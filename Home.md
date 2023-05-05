@@ -1,1 +1,5 @@
-Welcome to the cqless wiki!
+欢迎使用CQLESS！
+
+关于如何创建以及调用函数，请参考
+
+关于如何接入CQHTTP，请参考
